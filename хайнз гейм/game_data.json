@@ -1,0 +1,25 @@
+{
+  "1038948302": {
+    "balance": 12,
+    "damage": 10,
+    "crit_chance": 5,
+    "multishot": 1,
+    "total_damage_dealt": 131,
+    "total_hits": 12,
+    "last_hit": "2026-02-15T22:36:26.422382",
+    "username": "ZOV554",
+    "first_name": "Zzaha",
+    "last_seen": "2026-02-15T22:36:43.702753",
+    "has_strapon": false,
+    "has_arthur": false,
+    "has_slobody": false,
+    "has_water_gun": false,
+    "has_okak": false,
+    "boss_hp": 100000,
+    "last_boss_time": null,
+    "rebirth_count": 0,
+    "rebirth_damage_bonus": 0,
+    "rebirth_coin_bonus": 0,
+    "rebirth_price": 20000
+  }
+}
